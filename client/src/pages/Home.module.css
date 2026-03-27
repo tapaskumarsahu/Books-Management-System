@@ -1,0 +1,6 @@
+.hero{background:linear-gradient(90deg,rgba(108,92,231,0.06),transparent);padding:60px 16px;border-radius:8px}
+.inner{max-width:800px;margin:0 auto}
+.lead{color:var(--muted);font-size:1.05rem}
+.actions{margin-top:18px}
+.cta{background:var(--accent);color:white;padding:10px 16px;border-radius:8px;margin-right:12px}
+.secondary{color:var(--accent);padding:10px 16px;border-radius:8px}

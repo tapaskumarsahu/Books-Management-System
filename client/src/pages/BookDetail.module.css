@@ -1,0 +1,8 @@
+.wrap{background:#fff;padding:18px;border-radius:8px}
+.excerpt{color:var(--muted)}
+.meta{color:var(--muted);margin-top:8px}
+.reviews{margin-top:18px}
+.review{padding:12px;border-top:1px solid #f1f1f1}
+.by{font-weight:600}
+.text{margin-top:6px}
+.err{color:#b00020}
